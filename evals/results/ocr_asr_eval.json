@@ -1,0 +1,96 @@
+{
+  "dataset": "evals\\datasets\\ocr_asr_synthetic.jsonl",
+  "synthetic": true,
+  "rows": 4,
+  "mean_wer": 0.15257352941176472,
+  "mean_cer": 0.03571428571428571,
+  "by_variant": {
+    "clean": {
+      "rows": 2,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0
+    },
+    "noisy": {
+      "rows": 2,
+      "mean_wer": 0.30514705882352944,
+      "mean_cer": 0.07142857142857142
+    }
+  },
+  "by_modality": {
+    "image_ocr": {
+      "rows": 2,
+      "mean_wer": 0.1875,
+      "mean_cer": 0.03571428571428571
+    },
+    "video_asr": {
+      "rows": 2,
+      "mean_wer": 0.11764705882352941,
+      "mean_cer": 0.03571428571428571
+    }
+  },
+  "by_modality_variant": {
+    "image_ocr:clean": {
+      "rows": 1,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0
+    },
+    "image_ocr:noisy": {
+      "rows": 1,
+      "mean_wer": 0.375,
+      "mean_cer": 0.07142857142857142
+    },
+    "video_asr:clean": {
+      "rows": 1,
+      "mean_wer": 0.0,
+      "mean_cer": 0.0
+    },
+    "video_asr:noisy": {
+      "rows": 1,
+      "mean_wer": 0.23529411764705882,
+      "mean_cer": 0.07142857142857142
+    }
+  },
+  "results": [
+    {
+      "id": "img_clean_1",
+      "modality": "image_ocr",
+      "variant": "clean",
+      "media_file": "data/synthetic_media/clean_invoice.png",
+      "tts_generated": null,
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    {
+      "id": "img_noisy_1",
+      "modality": "image_ocr",
+      "variant": "noisy",
+      "media_file": "data/synthetic_media/noisy_invoice.png",
+      "tts_generated": null,
+      "wer": 0.375,
+      "cer": 0.07142857142857142
+    },
+    {
+      "id": "asr_clean_1",
+      "modality": "video_asr",
+      "variant": "clean",
+      "media_file": "data/synthetic_media/clean_demo.mp4",
+      "tts_generated": true,
+      "wer": 0.0,
+      "cer": 0.0
+    },
+    {
+      "id": "asr_noisy_1",
+      "modality": "video_asr",
+      "variant": "noisy",
+      "media_file": "data/synthetic_media/noisy_demo.mp4",
+      "tts_generated": true,
+      "wer": 0.23529411764705882,
+      "cer": 0.07142857142857142
+    }
+  ],
+  "notes": [
+    "Synthetic labelled set. References are known rendered/TTS text.",
+    "Hypotheses are labelled simulated clean/noisy recognition outputs for deterministic WER/CER measurement when real OCR/ASR models are not run.",
+    "Real OCR/ASR model runs are opt-in and require system deps/models (Tesseract, faster-whisper, ffmpeg)."
+  ]
+}

@@ -1,0 +1,79 @@
+[project]
+name = "doc-qa"
+version = "0.1.0"
+description = "Evidence-grounded multimodal document Q&A"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+dependencies = [
+    "aiosqlite>=0.20",
+    "fastapi>=0.115",
+    "fastembed>=0.4",
+    "httpx>=0.27",
+    "langchain-core>=0.3",
+    "langchain-openai>=0.3",
+    "langchain-qdrant>=0.2",
+    "langchain-text-splitters>=0.3",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.5",
+    "python-multipart>=0.0.12",
+    "qdrant-client>=1.12",
+    "python-magic>=0.4.27; sys_platform != 'win32'",
+    "python-magic-bin>=0.4.14; sys_platform == 'win32'",
+    "uvicorn[standard]>=0.32",
+]
+
+[project.optional-dependencies]
+ml = [
+    "faster-whisper>=1.1",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.4",
+    "presidio-analyzer>=2.2",
+    "pymupdf>=1.24",
+    "pytesseract>=0.3.13",
+    "python-docx>=1.1",
+    "sentence-transformers>=3.3",
+    "spacy>=3.8",
+]
+ui = ["streamlit>=1.40"]
+eval = ["jiwer>=3.0", "scikit-learn>=1.5"]
+synthetic = ["pymupdf>=1.24", "python-docx>=1.1"]
+
+[dependency-groups]
+dev = [
+    "asgi-lifespan>=2.1",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+markers = [
+    "real_models: calls real OpenAI/OCR/ASR/reranker models (opt-in, never CI default)",
+    "integration: exercises local Qdrant and the HTTP app",
+    "release_gate: release-blocking security, citation and structured-output gates",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ASYNC", "RUF"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/app"]

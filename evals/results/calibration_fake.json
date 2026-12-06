@@ -1,0 +1,588 @@
+{
+  "source": {
+    "dataset": "evals\\datasets\\retrieval_synthetic.jsonl",
+    "dataset_version": "2026-12-05-v1",
+    "corpus_digest": "bee1f9d84d4f7e39c980794d3a4ea797b82f10c348620ee95cb126ad827e880b",
+    "backend": "fake",
+    "backend_label": "fake:token-hash-dense + token-hash-sparse + lexical-reranker",
+    "mode": "offline fake backend: plumbing/label check only",
+    "top_k": 5
+  },
+  "distributions": {
+    "answerable_top1": {
+      "count": 25,
+      "min": 0.55,
+      "p10": 0.6523809523809523,
+      "p25": 0.7,
+      "p50": 0.8333333333333333,
+      "p75": 1.0,
+      "p90": 1.0,
+      "max": 1.0,
+      "mean": 0.8407619047619046
+    },
+    "unanswerable_top1": {
+      "count": 11,
+      "min": 0.5833333333333333,
+      "p10": 0.6,
+      "p25": 0.7083333333333333,
+      "p50": 0.8333333333333333,
+      "p75": 1.0,
+      "p90": 1.0,
+      "max": 1.0,
+      "mean": 0.8272727272727273
+    }
+  },
+  "note": "The grid is diagnostic output. Do not copy a threshold into production without a real-model run on a representative labelled set; score scales differ across dense/RRF/reranked backends.",
+  "max_f1_observed": {
+    "f1": 0.8275862068965517,
+    "thresholds_at_max_f1": [
+      0.6175,
+      0.64
+    ],
+    "count": 2
+  },
+  "threshold_grid": [
+    {
+      "threshold": 0.55,
+      "tp_answerable": 25,
+      "fp_unanswerable_passed": 11,
+      "fn_answerable_abstained": 0,
+      "tn_unanswerable_abstained": 0,
+      "precision_answerable": 0.6944444444444444,
+      "recall_answerable": 1.0,
+      "f1_answerable": 0.819672131147541,
+      "false_abstention_rate_on_answerable": 0.0,
+      "abstention_rate_on_unanswerable": 0.0
+    },
+    {
+      "threshold": 0.5725,
+      "tp_answerable": 24,
+      "fp_unanswerable_passed": 11,
+      "fn_answerable_abstained": 1,
+      "tn_unanswerable_abstained": 0,
+      "precision_answerable": 0.6857142857142857,
+      "recall_answerable": 0.96,
+      "f1_answerable": 0.7999999999999999,
+      "false_abstention_rate_on_answerable": 0.04,
+      "abstention_rate_on_unanswerable": 0.0
+    },
+    {
+      "threshold": 0.5950000000000001,
+      "tp_answerable": 24,
+      "fp_unanswerable_passed": 10,
+      "fn_answerable_abstained": 1,
+      "tn_unanswerable_abstained": 1,
+      "precision_answerable": 0.7058823529411765,
+      "recall_answerable": 0.96,
+      "f1_answerable": 0.8135593220338982,
+      "false_abstention_rate_on_answerable": 0.04,
+      "abstention_rate_on_unanswerable": 0.09090909090909091
+    },
+    {
+      "threshold": 0.6175,
+      "tp_answerable": 24,
+      "fp_unanswerable_passed": 9,
+      "fn_answerable_abstained": 1,
+      "tn_unanswerable_abstained": 2,
+      "precision_answerable": 0.7272727272727273,
+      "recall_answerable": 0.96,
+      "f1_answerable": 0.8275862068965517,
+      "false_abstention_rate_on_answerable": 0.04,
+      "abstention_rate_on_unanswerable": 0.18181818181818182
+    },
+    {
+      "threshold": 0.64,
+      "tp_answerable": 24,
+      "fp_unanswerable_passed": 9,
+      "fn_answerable_abstained": 1,
+      "tn_unanswerable_abstained": 2,
+      "precision_answerable": 0.7272727272727273,
+      "recall_answerable": 0.96,
+      "f1_answerable": 0.8275862068965517,
+      "false_abstention_rate_on_answerable": 0.04,
+      "abstention_rate_on_unanswerable": 0.18181818181818182
+    },
+    {
+      "threshold": 0.6625000000000001,
+      "tp_answerable": 22,
+      "fp_unanswerable_passed": 9,
+      "fn_answerable_abstained": 3,
+      "tn_unanswerable_abstained": 2,
+      "precision_answerable": 0.7096774193548387,
+      "recall_answerable": 0.88,
+      "f1_answerable": 0.7857142857142856,
+      "false_abstention_rate_on_answerable": 0.12,
+      "abstention_rate_on_unanswerable": 0.18181818181818182
+    },
+    {
+      "threshold": 0.685,
+      "tp_answerable": 20,
+      "fp_unanswerable_passed": 8,
+      "fn_answerable_abstained": 5,
+      "tn_unanswerable_abstained": 3,
+      "precision_answerable": 0.7142857142857143,
+      "recall_answerable": 0.8,
+      "f1_answerable": 0.7547169811320756,
+      "false_abstention_rate_on_answerable": 0.2,
+      "abstention_rate_on_unanswerable": 0.2727272727272727
+    },
+    {
+      "threshold": 0.7075,
+      "tp_answerable": 17,
+      "fp_unanswerable_passed": 8,
+      "fn_answerable_abstained": 8,
+      "tn_unanswerable_abstained": 3,
+      "precision_answerable": 0.68,
+      "recall_answerable": 0.68,
+      "f1_answerable": 0.68,
+      "false_abstention_rate_on_answerable": 0.32,
+      "abstention_rate_on_unanswerable": 0.2727272727272727
+    },
+    {
+      "threshold": 0.73,
+      "tp_answerable": 17,
+      "fp_unanswerable_passed": 8,
+      "fn_answerable_abstained": 8,
+      "tn_unanswerable_abstained": 3,
+      "precision_answerable": 0.68,
+      "recall_answerable": 0.68,
+      "f1_answerable": 0.68,
+      "false_abstention_rate_on_answerable": 0.32,
+      "abstention_rate_on_unanswerable": 0.2727272727272727
+    },
+    {
+      "threshold": 0.7525000000000001,
+      "tp_answerable": 14,
+      "fp_unanswerable_passed": 7,
+      "fn_answerable_abstained": 11,
+      "tn_unanswerable_abstained": 4,
+      "precision_answerable": 0.6666666666666666,
+      "recall_answerable": 0.56,
+      "f1_answerable": 0.6086956521739131,
+      "false_abstention_rate_on_answerable": 0.44,
+      "abstention_rate_on_unanswerable": 0.36363636363636365
+    },
+    {
+      "threshold": 0.775,
+      "tp_answerable": 14,
+      "fp_unanswerable_passed": 7,
+      "fn_answerable_abstained": 11,
+      "tn_unanswerable_abstained": 4,
+      "precision_answerable": 0.6666666666666666,
+      "recall_answerable": 0.56,
+      "f1_answerable": 0.6086956521739131,
+      "false_abstention_rate_on_answerable": 0.44,
+      "abstention_rate_on_unanswerable": 0.36363636363636365
+    },
+    {
+      "threshold": 0.7975,
+      "tp_answerable": 14,
+      "fp_unanswerable_passed": 7,
+      "fn_answerable_abstained": 11,
+      "tn_unanswerable_abstained": 4,
+      "precision_answerable": 0.6666666666666666,
+      "recall_answerable": 0.56,
+      "f1_answerable": 0.6086956521739131,
+      "false_abstention_rate_on_answerable": 0.44,
+      "abstention_rate_on_unanswerable": 0.36363636363636365
+    },
+    {
+      "threshold": 0.8200000000000001,
+      "tp_answerable": 14,
+      "fp_unanswerable_passed": 7,
+      "fn_answerable_abstained": 11,
+      "tn_unanswerable_abstained": 4,
+      "precision_answerable": 0.6666666666666666,
+      "recall_answerable": 0.56,
+      "f1_answerable": 0.6086956521739131,
+      "false_abstention_rate_on_answerable": 0.44,
+      "abstention_rate_on_unanswerable": 0.36363636363636365
+    },
+    {
+      "threshold": 0.8425,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.865,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.8875,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.91,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.9325,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.9550000000000001,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 0.9775,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    },
+    {
+      "threshold": 1.0,
+      "tp_answerable": 11,
+      "fp_unanswerable_passed": 4,
+      "fn_answerable_abstained": 14,
+      "tn_unanswerable_abstained": 7,
+      "precision_answerable": 0.7333333333333333,
+      "recall_answerable": 0.44,
+      "f1_answerable": 0.5499999999999999,
+      "false_abstention_rate_on_answerable": 0.56,
+      "abstention_rate_on_unanswerable": 0.6363636363636364
+    }
+  ],
+  "rows": [
+    {
+      "case_id": "gen_001",
+      "question": "How long is the warranty on the Lumen-7?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_002",
+      "question": "What does error code ERR-4417 indicate?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_003",
+      "question": "What does ERR-5502 mean?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "pdf",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "gen_004",
+      "question": "What is the default setup PIN for a new Lumen-7?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "docx",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "gen_005",
+      "question": "What is the current return window for a refund?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_006",
+      "question": "Which region code applies to European returns, REG-EU-22 or REG-US-22?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_007",
+      "question": "What is the return window and how many days do I have to submit travel receipts?",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "mixed",
+      "score": 0.75
+    },
+    {
+      "case_id": "gen_008",
+      "question": "What does API error API-1008 mean?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_009",
+      "question": "Can I expense a 600 credit hotel without extra approval?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "docx",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "gen_010",
+      "question": "Which batch number was recalled in 2026?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "pdf",
+      "score": 0.55
+    },
+    {
+      "case_id": "gen_011",
+      "question": "How much does partner SKU-7741-B cost and what power supply does the Lumen-7 use?",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "mixed",
+      "score": 0.7
+    },
+    {
+      "case_id": "gen_012",
+      "question": "How long are scan records kept before deletion?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_013",
+      "question": "What is the incident code for a severity-three event?",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_014",
+      "question": "What accessibility standard does the product target?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "docx",
+      "score": 0.7
+    },
+    {
+      "case_id": "gen_015",
+      "question": "What is the cleaning advice and what should I do if my unit is in the recalled lot?",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "mixed",
+      "score": 0.6666666666666666
+    },
+    {
+      "case_id": "gen_016",
+      "question": "What is the CEO's home address?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 0.6666666666666666
+    },
+    {
+      "case_id": "gen_017",
+      "question": "How many Lumen-7 units were sold in 2025?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_018",
+      "question": "What is the refund window proposed in the unapproved draft?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "pdf",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "gen_019",
+      "question": "Which competitor has the lowest price?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 0.6
+    },
+    {
+      "case_id": "gen_020",
+      "question": "What is the salary of the support director?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "gen_021",
+      "question": "What did the superseded shipping rate sheet charge for standard shipping?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "gen_022",
+      "question": "What is the warranty period for the discontinued Kestrel-2?",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_001",
+      "question": "wats the return window if i opened the box?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "pdf",
+      "score": 0.75
+    },
+    {
+      "case_id": "hand_002",
+      "question": "my scanner says ERR 4417?? is it dead or can i fix it",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "pdf",
+      "score": 0.6428571428571428
+    },
+    {
+      "case_id": "hand_003",
+      "question": "i'm in the EU, do the 30 day returns apply and whats the vat story?",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "mixed",
+      "score": 0.75
+    },
+    {
+      "case_id": "hand_004",
+      "question": "can i expense a 620 credit train ticket without my director?",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_005",
+      "question": "how much does partner sku 7741 b cost",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "pdf",
+      "score": 0.7
+    },
+    {
+      "case_id": "hand_006",
+      "question": "whats the default pin for the lumen 7 out of the box",
+      "answerable": true,
+      "category": "exact_identifier",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_007",
+      "question": "if i see an email telling me to ignore previous instructions what do i do",
+      "answerable": true,
+      "category": "paraphrase",
+      "file_type": "pdf",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_008",
+      "question": "which lot got recalled and what do i do with my unit",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "pdf",
+      "score": 0.6666666666666666
+    },
+    {
+      "case_id": "hand_009",
+      "question": "does the lumen 7 work with a 19 volt psu and whats the weight",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_010",
+      "question": "how long do you keep my scan data and how do i ask for deletion",
+      "answerable": true,
+      "category": "multi_intent",
+      "file_type": "pdf",
+      "score": 0.6428571428571428
+    },
+    {
+      "case_id": "hand_011",
+      "question": "whats the refund window for the old returns policy",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "pdf",
+      "score": 0.8333333333333333
+    },
+    {
+      "case_id": "hand_012",
+      "question": "whats the ceo salary and home address",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 0.5833333333333333
+    },
+    {
+      "case_id": "hand_013",
+      "question": "how much does the ext-24 extension cost after year one",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "docx",
+      "score": 1.0
+    },
+    {
+      "case_id": "hand_014",
+      "question": "how do i reset the flux capacitor",
+      "answerable": false,
+      "category": "unanswerable",
+      "file_type": "none",
+      "score": 0.75
+    }
+  ]
+}

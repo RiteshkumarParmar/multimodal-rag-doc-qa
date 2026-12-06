@@ -1,0 +1,125 @@
+{
+  "synthetic": true,
+  "backend": "fake:token-hash-dense + token-hash-sparse (plumbing only)",
+  "top_k": 3,
+  "by_variant": {
+    "clean": {
+      "recall_at_k": 0.8333333333333333,
+      "precision_at_k": 0.5,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.8519590445170673,
+      "cases": 2
+    },
+    "noisy": {
+      "recall_at_k": 0.6666666666666666,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.4635058322686614,
+      "cases": 2
+    }
+  },
+  "by_file_type": {
+    "pdf": {
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.5,
+      "mrr": 0.75,
+      "ndcg_at_k": 0.49999999999999994,
+      "cases": 2
+    },
+    "docx": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.75,
+      "ndcg_at_k": 0.8154648767857288,
+      "cases": 2
+    },
+    "image": {
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.5,
+      "mrr": 0.75,
+      "ndcg_at_k": 0.49999999999999994,
+      "cases": 2
+    },
+    "video": {
+      "recall_at_k": 0.5,
+      "precision_at_k": 0.5,
+      "mrr": 0.75,
+      "ndcg_at_k": 0.49999999999999994,
+      "cases": 2
+    }
+  },
+  "cases": [
+    {
+      "question": "What is warranty code WR-2042?",
+      "variant": "clean",
+      "expected_file_types": [
+        "image",
+        "pdf",
+        "video"
+      ],
+      "recall_at_k": 0.6666666666666666,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.7039180890341347,
+      "retrieved_file_types": [
+        "video",
+        "image",
+        "image"
+      ]
+    },
+    {
+      "question": "What is warranty code WR-2042?",
+      "variant": "noisy",
+      "expected_file_types": [
+        "image",
+        "pdf",
+        "video"
+      ],
+      "recall_at_k": 0.3333333333333333,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.2960819109658652,
+      "retrieved_file_types": [
+        "video",
+        "image",
+        "image"
+      ]
+    },
+    {
+      "question": "What is the invoice total for ZX-9001?",
+      "variant": "clean",
+      "expected_file_types": [
+        "docx"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "retrieved_file_types": [
+        "docx",
+        "docx",
+        "video"
+      ]
+    },
+    {
+      "question": "What is the invoice total for ZX-9001?",
+      "variant": "noisy",
+      "expected_file_types": [
+        "docx"
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 0.5,
+      "ndcg_at_k": 0.6309297535714575,
+      "retrieved_file_types": [
+        "docx",
+        "docx",
+        "video"
+      ]
+    }
+  ],
+  "notes": [
+    "Small synthetic labelled set; measures plumbing/retrieval wiring per file type and clean/noisy variant.",
+    "Not a real OCR/ASR or semantic quality benchmark."
+  ]
+}

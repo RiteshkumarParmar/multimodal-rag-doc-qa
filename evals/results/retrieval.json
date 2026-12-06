@@ -1,0 +1,2592 @@
+{
+  "run": {
+    "date": "2026-12-06T12:37:47+00:00",
+    "dataset": "evals\\datasets\\retrieval_synthetic.jsonl",
+    "dataset_digest": "a1017a7f11636ca3",
+    "dataset_version": "2026-12-05-v1",
+    "backend": "fake",
+    "backend_label": "fake:token-hash-dense + token-hash-sparse + lexical-reranker",
+    "mode": "offline fake backend: plumbing/label check only",
+    "top_k": 5,
+    "candidate_k": 20,
+    "corpus_digest": "bee1f9d84d4f7e39c980794d3a4ea797b82f10c348620ee95cb126ad827e880b",
+    "indexed_children": 97,
+    "indexed_parents": 97,
+    "scope_workspace": "eval_workspace"
+  },
+  "dataset_counts": {
+    "cases": 36,
+    "answerable": 25,
+    "unanswerable": 11
+  },
+  "variants": {
+    "dense": {
+      "level": "child",
+      "description": "dense-only child search",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.6,
+        "precision_at_k": 0.16800000000000004,
+        "mrr": 0.4646666666666666,
+        "ndcg_at_k": 0.4761573903328027,
+        "candidate_recall_at_k": 0.92,
+        "final_precision_at_k": 0.16800000000000004,
+        "latency_ms": {
+          "p50": 5.93690003734082,
+          "p95": 9.776099910959603
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 0.75,
+            "precision_at_k": 0.18,
+            "mrr": 0.5583333333333333,
+            "ndcg_at_k": 0.6027750296818757,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.18,
+            "latency_ms": {
+              "p50": 5.829600035212934,
+              "p95": 9.527209989028051
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.2857142857142857,
+            "precision_at_k": 0.1142857142857143,
+            "mrr": 0.21904761904761902,
+            "ndcg_at_k": 0.19915945924096853,
+            "candidate_recall_at_k": 0.8571428571428571,
+            "final_precision_at_k": 0.1142857142857143,
+            "latency_ms": {
+              "p50": 4.826499964110553,
+              "p95": 6.232079991605133
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.6875,
+            "precision_at_k": 0.2,
+            "mrr": 0.5625,
+            "ndcg_at_k": 0.5602585308518162,
+            "candidate_recall_at_k": 0.875,
+            "final_precision_at_k": 0.2,
+            "latency_ms": {
+              "p50": 6.6443500109016895,
+              "p95": 9.550274920184165
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.6666666666666666,
+            "precision_at_k": 0.13333333333333333,
+            "mrr": 0.537037037037037,
+            "ndcg_at_k": 0.5701033059523842,
+            "candidate_recall_at_k": 0.8333333333333334,
+            "final_precision_at_k": 0.13333333333333333,
+            "latency_ms": {
+              "p50": 5.722300033085048,
+              "p95": 8.56621996499598
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.375,
+            "precision_at_k": 0.15000000000000002,
+            "mrr": 0.3333333333333333,
+            "ndcg_at_k": 0.2892296254793709,
+            "candidate_recall_at_k": 0.875,
+            "final_precision_at_k": 0.15000000000000002,
+            "latency_ms": {
+              "p50": 5.944000033196062,
+              "p95": 6.280289991991594
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 0.625,
+            "precision_at_k": 0.20000000000000004,
+            "mrr": 0.45416666666666666,
+            "ndcg_at_k": 0.4680072085692604,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.20000000000000004,
+            "latency_ms": {
+              "p50": 6.013899983372539,
+              "p95": 10.18654994550161
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.11861329943102608,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 10.077199898660183
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.944847956559586,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.320200002752244
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.52129602861432,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.395000033080578
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.288800060749054
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 6.090899929404259
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 5.722300033085048
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.6131471927654584,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 5.880900076590478
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.776800029911101
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.571699960157275
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 5.93690003734082
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.5437713091520254,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 4.826499964110553
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.469799999147654
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.557999972254038
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 5.961399991065264
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 6.007099989801645
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 3.2176999375224113
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 3.986300085671246
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 6.328499992378056
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 3.716500010341406
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 3.7121999775990844
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.5,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.198199952952564
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9327783893101107,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 7.19780009239912
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 4.476699978113174
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 3.523699939250946
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.2,
+          "ndcg_at_k": 0.23719771276929622,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.746499937027693
+        }
+      ]
+    },
+    "sparse": {
+      "level": "child",
+      "description": "sparse-only child search",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.68,
+        "precision_at_k": 0.19200000000000006,
+        "mrr": 0.5633333333333332,
+        "ndcg_at_k": 0.5765136330790697,
+        "candidate_recall_at_k": 0.88,
+        "final_precision_at_k": 0.19200000000000006,
+        "latency_ms": {
+          "p50": 7.577200070954859,
+          "p95": 10.96382001414895
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.26,
+            "mrr": 0.85,
+            "ndcg_at_k": 0.8820670127347678,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.26,
+            "latency_ms": {
+              "p50": 8.035149949137121,
+              "p95": 10.944845015183091
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.35714285714285715,
+            "precision_at_k": 0.14285714285714285,
+            "mrr": 0.2619047619047619,
+            "ndcg_at_k": 0.24347567583652147,
+            "candidate_recall_at_k": 0.7142857142857143,
+            "final_precision_at_k": 0.14285714285714285,
+            "latency_ms": {
+              "p50": 7.238799938932061,
+              "p95": 8.625249972101301
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.5625,
+            "precision_at_k": 0.15000000000000002,
+            "mrr": 0.46875,
+            "ndcg_at_k": 0.4859801210966763,
+            "candidate_recall_at_k": 0.875,
+            "final_precision_at_k": 0.15000000000000002,
+            "latency_ms": {
+              "p50": 7.451549987308681,
+              "p95": 10.617685021134093
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.7777777777777778,
+            "precision_at_k": 0.15555555555555556,
+            "mrr": 0.4722222222222222,
+            "ndcg_at_k": 0.5504883969288026,
+            "candidate_recall_at_k": 0.8333333333333334,
+            "final_precision_at_k": 0.15555555555555556,
+            "latency_ms": {
+              "p50": 6.846000091172755,
+              "p95": 10.304140020161867
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.25,
+            "precision_at_k": 0.1,
+            "mrr": 0.20833333333333331,
+            "ndcg_at_k": 0.1733566009043177,
+            "candidate_recall_at_k": 0.625,
+            "final_precision_at_k": 0.1,
+            "latency_ms": {
+              "p50": 7.980299997143447,
+              "p95": 8.677074982551858
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 0.75,
+            "precision_at_k": 0.25,
+            "mrr": 0.75,
+            "ndcg_at_k": 0.7304182375833538,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.25,
+            "latency_ms": {
+              "p50": 7.5097999651916325,
+              "p95": 11.0638250305783
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 9.596599964424968
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 8.098799968138337
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 7.971499930135906
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.405700024217367
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8262346571285599,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.167500051669776
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.236899971961975
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 7.577200070954859
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.502100033685565
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.846000091172755
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.2097000405192375
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.3868528072345416,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.728899993002415
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 7.702099974267185
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 10.9031000174582
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 7.585600018501282
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 7.238799938932061
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 7.31749995611608
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.979000013321638
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 8.383399923332036
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.2686000019311905
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.569999990053475
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 4.528099903836846
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 4.416299983859062
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6240505200038378,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 4.685300053097308
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 6.198699935339391
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.3868528072345416,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 6.853599916212261
+        }
+      ]
+    },
+    "hybrid": {
+      "level": "child",
+      "description": "dense + sparse with RRF, child search",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.7,
+        "precision_at_k": 0.20000000000000007,
+        "mrr": 0.5966666666666667,
+        "ndcg_at_k": 0.591404534672533,
+        "candidate_recall_at_k": 0.92,
+        "final_precision_at_k": 0.20000000000000007,
+        "latency_ms": {
+          "p50": 14.13899997714907,
+          "p95": 17.284840042702854
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.26,
+            "mrr": 0.85,
+            "ndcg_at_k": 0.8817580134572092,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.26,
+            "latency_ms": {
+              "p50": 13.51799996336922,
+              "p95": 17.696969927055765
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.2857142857142857,
+            "precision_at_k": 0.1142857142857143,
+            "mrr": 0.2738095238095238,
+            "ndcg_at_k": 0.21290892972907252,
+            "candidate_recall_at_k": 0.7142857142857143,
+            "final_precision_at_k": 0.1142857142857143,
+            "latency_ms": {
+              "p50": 13.202400063164532,
+              "p95": 15.471629973035306
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.6875,
+            "precision_at_k": 0.2,
+            "mrr": 0.5625,
+            "ndcg_at_k": 0.5596463405172156,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2,
+            "latency_ms": {
+              "p50": 14.687999966554344,
+              "p95": 17.160295037319884
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.6666666666666666,
+            "precision_at_k": 0.13333333333333333,
+            "mrr": 0.5555555555555556,
+            "ndcg_at_k": 0.5846510563492129,
+            "candidate_recall_at_k": 0.9444444444444444,
+            "final_precision_at_k": 0.13333333333333333,
+            "latency_ms": {
+              "p50": 14.13899997714907,
+              "p95": 15.116059966385365
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.25,
+            "precision_at_k": 0.1,
+            "mrr": 0.3333333333333333,
+            "ndcg_at_k": 0.2299301972870469,
+            "candidate_recall_at_k": 0.625,
+            "final_precision_at_k": 0.1,
+            "latency_ms": {
+              "p50": 14.120850013568997,
+              "p95": 15.506459958851337
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 0.875,
+            "precision_at_k": 0.2833333333333334,
+            "mrr": 0.7152777777777778,
+            "ndcg_at_k": 0.7169610892101851,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2833333333333334,
+            "latency_ms": {
+              "p50": 13.605549931526184,
+              "p95": 18.467899988172576
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.11861329943102608,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 16.62060001399368
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 19.71089991275221
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9327783893101107,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 11.309999972581863
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.235499944537878
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 15.788400080054998
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.614899992011487
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.6131471927654584,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 13.202400063164532
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.13899997714907
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.936899999156594
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.314099913462996
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.039299963973463
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.450900049880147
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 12.77010003104806
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 14.439099933952093
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 15.588899957947433
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.579599903896451
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6590018048024133,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 12.896999949589372
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 11.017999961040914
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 8.706300053745508
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.1474000364542
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.096699978224933
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.799399926327169
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.26406812257259094,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 12.278700014576316
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 10.08369994815439
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.198000008240342
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "level": "child",
+      "description": "hybrid RRF candidates re-scored by a deterministic lexical reranker",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.86,
+        "precision_at_k": 0.2560000000000001,
+        "mrr": 0.82,
+        "ndcg_at_k": 0.8111192896038688,
+        "candidate_recall_at_k": 0.92,
+        "final_precision_at_k": 0.2560000000000001,
+        "latency_ms": {
+          "p50": 14.870599959976971,
+          "p95": 19.39782004337758
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.26,
+            "mrr": 0.95,
+            "ndcg_at_k": 0.9630929753571458,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.26,
+            "latency_ms": {
+              "p50": 15.820449974853545,
+              "p95": 18.910095054889098
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.6428571428571429,
+            "precision_at_k": 0.2571428571428571,
+            "mrr": 0.5714285714285714,
+            "ndcg_at_k": 0.5500492722192506,
+            "candidate_recall_at_k": 0.7142857142857143,
+            "final_precision_at_k": 0.2571428571428571,
+            "latency_ms": {
+              "p50": 13.55969998985529,
+              "p95": 15.998929995112121
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.875,
+            "precision_at_k": 0.25,
+            "mrr": 0.875,
+            "ndcg_at_k": 0.8495884476238134,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.25,
+            "latency_ms": {
+              "p50": 13.571349962148815,
+              "p95": 20.25751005858183
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.7777777777777778,
+            "precision_at_k": 0.15555555555555556,
+            "mrr": 0.7222222222222222,
+            "ndcg_at_k": 0.7367699726190509,
+            "candidate_recall_at_k": 0.9444444444444444,
+            "final_precision_at_k": 0.15555555555555556,
+            "latency_ms": {
+              "p50": 15.589400078170002,
+              "p95": 17.654140084050596
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.625,
+            "precision_at_k": 0.25,
+            "mrr": 0.5,
+            "ndcg_at_k": 0.5200698027129531,
+            "candidate_recall_at_k": 0.625,
+            "final_precision_at_k": 0.25,
+            "latency_ms": {
+              "p50": 13.610300025902689,
+              "p95": 16.05926001793705
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg_at_k": 0.9638977729727873,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.3333333333333333,
+            "latency_ms": {
+              "p50": 13.394599955063313,
+              "p95": 20.69659503758885
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 16.97909994982183
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 19.788000034168363
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 15.929799992591143
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.711099957115948
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 11.918599950149655
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.21449999604374
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6934264036172708,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 13.55969998985529
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.589400078170002
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.379700089804828
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 16.628699959255755
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 13.660900061950088
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 21.807100041769445
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.83710008021444
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 15.224099974147975
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.3868528072345416,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 16.482500010170043
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.033799964934587
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 7.9193999990820885
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 11.294499970972538
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.076899965293705
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.156599968671799
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.155199931934476
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.7967075809905066,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.37699996959418
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9197207891481876,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 11.88979996368289
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 11.548100039362907
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.8503449055347546,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 14.870599959976971
+        }
+      ]
+    },
+    "parent_child_on": {
+      "level": "parent",
+      "description": "hybrid child search mapped up to parent/context units",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.7,
+        "precision_at_k": 0.20000000000000007,
+        "mrr": 0.5966666666666667,
+        "ndcg_at_k": 0.591404534672533,
+        "candidate_recall_at_k": 0.92,
+        "final_precision_at_k": 0.20000000000000007,
+        "latency_ms": {
+          "p50": 13.067000079900026,
+          "p95": 17.198559921234846
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.26,
+            "mrr": 0.85,
+            "ndcg_at_k": 0.8817580134572092,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.26,
+            "latency_ms": {
+              "p50": 13.99359997594729,
+              "p95": 20.230979972984645
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.2857142857142857,
+            "precision_at_k": 0.1142857142857143,
+            "mrr": 0.2738095238095238,
+            "ndcg_at_k": 0.21290892972907252,
+            "candidate_recall_at_k": 0.7142857142857143,
+            "final_precision_at_k": 0.1142857142857143,
+            "latency_ms": {
+              "p50": 10.366400005295873,
+              "p95": 16.61321991123259
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.6875,
+            "precision_at_k": 0.2,
+            "mrr": 0.5625,
+            "ndcg_at_k": 0.5596463405172156,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2,
+            "latency_ms": {
+              "p50": 13.692500011529773,
+              "p95": 16.397089970996603
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.6666666666666666,
+            "precision_at_k": 0.13333333333333333,
+            "mrr": 0.5555555555555556,
+            "ndcg_at_k": 0.5846510563492129,
+            "candidate_recall_at_k": 0.9444444444444444,
+            "final_precision_at_k": 0.13333333333333333,
+            "latency_ms": {
+              "p50": 14.471800066530704,
+              "p95": 19.923119945451614
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.25,
+            "precision_at_k": 0.1,
+            "mrr": 0.3333333333333333,
+            "ndcg_at_k": 0.2299301972870469,
+            "candidate_recall_at_k": 0.625,
+            "final_precision_at_k": 0.1,
+            "latency_ms": {
+              "p50": 13.123099983204156,
+              "p95": 16.915109904948622
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 0.875,
+            "precision_at_k": 0.2833333333333334,
+            "mrr": 0.7152777777777778,
+            "ndcg_at_k": 0.7169610892101851,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2833333333333334,
+            "latency_ms": {
+              "p50": 12.834900000598282,
+              "p95": 16.946049995021895
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.11861329943102608,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 16.79979998152703
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 13.740699971094728
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9327783893101107,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 14.246499980799854
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.471800066530704
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 13.067000079900026
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.193000013008714
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.6131471927654584,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 10.366400005295873
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 22.772399941459298
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.725200016982853
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.124800011515617
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.204399940557778
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.31799994315952
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.796599978581071
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 15.649199951440096
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 17.216999898664653
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.718100027181208
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6590018048024133,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 12.602799921296537
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 11.041800025850534
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 7.660800009034574
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.943799930624664
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.543600026518106
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.530199971981347
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.26406812257259094,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.290100027807057
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 7.576399948447943
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 9.424400050193071
+        }
+      ]
+    },
+    "parent_child_off": {
+      "level": "parent",
+      "description": "hybrid search over a flat parent/context index",
+      "metrics": {
+        "cases": 25,
+        "recall_at_k": 0.7,
+        "precision_at_k": 0.20000000000000007,
+        "mrr": 0.5966666666666667,
+        "ndcg_at_k": 0.591404534672533,
+        "candidate_recall_at_k": 0.92,
+        "final_precision_at_k": 0.20000000000000007,
+        "latency_ms": {
+          "p50": 13.383600045926869,
+          "p95": 17.401979980058968
+        }
+      },
+      "slices": {
+        "category": {
+          "exact_identifier": {
+            "cases": 10,
+            "recall_at_k": 1.0,
+            "precision_at_k": 0.26,
+            "mrr": 0.85,
+            "ndcg_at_k": 0.8817580134572092,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.26,
+            "latency_ms": {
+              "p50": 14.202249993104488,
+              "p95": 64.43321499391465
+            }
+          },
+          "multi_intent": {
+            "cases": 7,
+            "recall_at_k": 0.2857142857142857,
+            "precision_at_k": 0.1142857142857143,
+            "mrr": 0.2738095238095238,
+            "ndcg_at_k": 0.21290892972907252,
+            "candidate_recall_at_k": 0.7142857142857143,
+            "final_precision_at_k": 0.1142857142857143,
+            "latency_ms": {
+              "p50": 10.735400021076202,
+              "p95": 15.276050055399537
+            }
+          },
+          "paraphrase": {
+            "cases": 8,
+            "recall_at_k": 0.6875,
+            "precision_at_k": 0.2,
+            "mrr": 0.5625,
+            "ndcg_at_k": 0.5596463405172156,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2,
+            "latency_ms": {
+              "p50": 13.197100022807717,
+              "p95": 16.780039941659197
+            }
+          }
+        },
+        "file_type": {
+          "docx": {
+            "cases": 9,
+            "recall_at_k": 0.6666666666666666,
+            "precision_at_k": 0.13333333333333333,
+            "mrr": 0.5555555555555556,
+            "ndcg_at_k": 0.5846510563492129,
+            "candidate_recall_at_k": 0.9444444444444444,
+            "final_precision_at_k": 0.13333333333333333,
+            "latency_ms": {
+              "p50": 13.861300074495375,
+              "p95": 67.77135999873278
+            }
+          },
+          "mixed": {
+            "cases": 4,
+            "recall_at_k": 0.25,
+            "precision_at_k": 0.1,
+            "mrr": 0.3333333333333333,
+            "ndcg_at_k": 0.2299301972870469,
+            "candidate_recall_at_k": 0.625,
+            "final_precision_at_k": 0.1,
+            "latency_ms": {
+              "p50": 14.997700054664165,
+              "p95": 15.325475065037608
+            }
+          },
+          "pdf": {
+            "cases": 12,
+            "recall_at_k": 0.875,
+            "precision_at_k": 0.2833333333333334,
+            "mrr": 0.7152777777777778,
+            "ndcg_at_k": 0.7169610892101851,
+            "candidate_recall_at_k": 1.0,
+            "final_precision_at_k": 0.2833333333333334,
+            "latency_ms": {
+              "p50": 12.575950066093355,
+              "p95": 17.357669968623668
+            }
+          }
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "gen_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.11861329943102608,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 17.30069995392114
+        },
+        {
+          "case_id": "gen_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 17.427299986593425
+        },
+        {
+          "case_id": "gen_003",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9327783893101107,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 15.798200038261712
+        },
+        {
+          "case_id": "gen_004",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 102.89259999990463
+        },
+        {
+          "case_id": "gen_005",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 13.010599999688566
+        },
+        {
+          "case_id": "gen_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.17159999255091
+        },
+        {
+          "case_id": "gen_007",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.6131471927654584,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.950000098906457
+        },
+        {
+          "case_id": "gen_008",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.089499996975064
+        },
+        {
+          "case_id": "gen_009",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 13.383600045926869
+        },
+        {
+          "case_id": "gen_010",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 12.678800034336746
+        },
+        {
+          "case_id": "gen_011",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.045400010421872
+        },
+        {
+          "case_id": "gen_012",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 15.81309991888702
+        },
+        {
+          "case_id": "gen_013",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 14.232899993658066
+        },
+        {
+          "case_id": "gen_014",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 13.861300074495375
+        },
+        {
+          "case_id": "gen_015",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 15.37490007467568
+        },
+        {
+          "case_id": "hand_001",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.4306765580733931,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 11.425700038671494
+        },
+        {
+          "case_id": "hand_002",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6590018048024133,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 12.473100097849965
+        },
+        {
+          "case_id": "hand_003",
+          "category": "multi_intent",
+          "file_type": "mixed",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 8.184800040908158
+        },
+        {
+          "case_id": "hand_004",
+          "category": "paraphrase",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 8.327700081281364
+        },
+        {
+          "case_id": "hand_005",
+          "category": "exact_identifier",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 1.0,
+          "ndcg_at_k": 1.0,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 10.435300064273179
+        },
+        {
+          "case_id": "hand_006",
+          "category": "exact_identifier",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.2,
+          "mrr": 0.5,
+          "ndcg_at_k": 0.6309297535714574,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 7.349999970756471
+        },
+        {
+          "case_id": "hand_007",
+          "category": "paraphrase",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.4,
+          "mrr": 1.0,
+          "ndcg_at_k": 0.9639404333166532,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.4,
+          "latency_ms": 10.391200077719986
+        },
+        {
+          "case_id": "hand_008",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.25,
+          "ndcg_at_k": 0.26406812257259094,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 10.599300032481551
+        },
+        {
+          "case_id": "hand_009",
+          "category": "multi_intent",
+          "file_type": "docx",
+          "answerable": true,
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_k": 0.0,
+          "candidate_recall_at_k": 0.5,
+          "final_precision_at_k": 0.0,
+          "latency_ms": 10.735400021076202
+        },
+        {
+          "case_id": "hand_010",
+          "category": "multi_intent",
+          "file_type": "pdf",
+          "answerable": true,
+          "recall_at_k": 0.5,
+          "precision_at_k": 0.2,
+          "mrr": 0.3333333333333333,
+          "ndcg_at_k": 0.3065735963827292,
+          "candidate_recall_at_k": 1.0,
+          "final_precision_at_k": 0.2,
+          "latency_ms": 8.232600055634975
+        }
+      ]
+    }
+  }
+}
